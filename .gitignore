@@ -1,0 +1,12 @@
+.env
+.venv
+__pycache__/
+*.pyc
+stream.jsonl
+guesses.jsonl
+results/
+widget/embed.html
+widget/catalog.json
+unigram_freq.csv
+blogpost.txt
+blogpost.txt

@@ -1,0 +1,9 @@
+# Featherless IDs for the screenshot lineup.
+# Missing on Featherless: Inkling, Command A+, MiMo-V2.5-Pro (using MiMo-V2.5).
+moonshotai/Kimi-K3
+zai-org/GLM-5.2
+MiniMaxAI/MiniMax-M3
+XiaomiMiMo/MiMo-V2.5
+mistralai/Mistral-Medium-3.5-128B
+google/gemma-4-31B-it
+openai/gpt-oss-120b
