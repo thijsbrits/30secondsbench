@@ -12,14 +12,14 @@ from bench.normalize import is_pass
 
 PASS_DISPLAY = "..."
 
-GUESS_TOOL_NAME = "submit"
+GUESS_TOOL_NAME = "react"
 
 GUESS_TOOL: dict[str, Any] = {
     "type": "function",
     "function": {
         "name": GUESS_TOOL_NAME,
         "description": (
-            "Submit your turn: pass if you need more explanation, "
+            "Submit your reaction: pass if you need more explanation, "
             "or guess a single word."
         ),
         "parameters": {
@@ -29,13 +29,12 @@ GUESS_TOOL: dict[str, Any] = {
                     "type": "string",
                     "enum": ["pass", "guess"],
                     "description": (
-                        "pass = wait for more explanation; "
-                        "guess = commit a word"
+                        "pass = wait for more explanation; guess = commit a word"
                     ),
                 },
                 "word": {
                     "type": "string",
-                    "description": "Required when action is guess. One word.",
+                    "description": "Required when reaction is guess. One word.",
                 },
             },
             "required": ["action"],
