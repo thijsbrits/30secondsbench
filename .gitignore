@@ -1,3 +1,4 @@
+.DS_Store
 .env
 .venv
 __pycache__/
@@ -5,7 +6,6 @@ __pycache__/
 stream.jsonl
 guesses.jsonl
 results/
-widget/embed.html
-widget/catalog.json
+widget/
 unigram_freq.csv
 blogpost.txt
